@@ -1,0 +1,1 @@
+{"name":"pp-studio","private":true,"type":"module","engines":{"node":"24.x"},"scripts":{"start":"node local.js"},"dependencies":{"@modelcontextprotocol/sdk":"1.32.2"}}
